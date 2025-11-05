@@ -26,7 +26,7 @@ In-person feedback after each session - one positive and one negative (submitted
 
 ## R part 1
 
-### Pros
+### Pros
 
 - well explained
 - nice intro to RStudio before we get into the nitty gritty
@@ -44,7 +44,7 @@ In-person feedback after each session - one positive and one negative (submitted
 
 ## OpenRefine
 
-### Pros
+### Pros
 
 - very good structure, no complaints :)
 - understanding what it is + what it does + how to use it
@@ -53,7 +53,7 @@ In-person feedback after each session - one positive and one negative (submitted
 - clear at showing actual uses of OpenRefine
 - will be very useful
 
-### Cons
+### Cons
 
 - exporting clean data
 - pacing was slightly too fast as I was delayed on one step and struggled to get caught up
