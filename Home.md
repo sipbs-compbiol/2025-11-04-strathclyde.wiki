@@ -2,7 +2,7 @@ Welcome to the 2025-11-04-strathclyde wiki!
 
 In-person feedback after each session - one positive and one negative (submitted on sticky notes)
 
-## Shell
+## Shell
 
 ### Pros
 
